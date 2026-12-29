@@ -14,3 +14,10 @@
 - License gate: `python3 tools/verify_license_zones.py` (Apache-2.0 core, Four-Zone firewall)
 - Unit tests: `python3 -m unittest discover -s tests -v`
 - Guide: [`AGENTS.md`](./AGENTS.md) · Repo: `https://github.com/Sysruna/spanproof`
+
+## Standalone & MSA Integration
+- Portal showcase: https://www.sysruna.com/oss/spanproof
+- Default port: `8803` (`SPANPROOF_PORT`), bind `SPANPROOF_HOST`
+- Contracts: byte-pinned Draft 2020-12 `schemas/contracts/` (`v0.2.2`)
+- Error envelope: RFC 9457 Problem Details (`urn:x-sysruna:problem:spanproof/...`)
+- Verification: `python3 tools/verify_contracts.py && python3 tools/verify_license_zones.py && python3 -m unittest discover -s tests -v`

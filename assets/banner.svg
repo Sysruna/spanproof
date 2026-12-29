@@ -1,20 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="spanproof banner">
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="spanproof - Agent Trace Evaluation, Citation Proof &amp; Pass@k Gate">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg-spanproof" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0A1120"/>
+      <stop offset="100%" stop-color="#070D19"/>
     </linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#8B5CF6"/>
+    <linearGradient id="acc-spanproof" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
+    <radialGradient id="glowL-spanproof" cx="18%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR-spanproof" cx="90%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-spanproof" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-opacity="0.42" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
-  <rect x="0" y="0" width="960" height="4" fill="url(#ac)"/>
-  <circle cx="840" cy="120" r="88" fill="#8B5CF6" opacity="0.12"/>
-  <circle cx="840" cy="120" r="54" fill="#8B5CF6" opacity="0.18"/>
-  <text x="56" y="82" fill="#8B5CF6" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="600" letter-spacing="2">SYSRUNA / SPANPROOF · :8803</text>
-  <text x="56" y="138" fill="#F8FAFC" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="52" font-weight="700">spanproof</text>
-  <text x="56" y="178" fill="#94A3B8" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="18">Agent trace evaluation, citation proof, and regression grading engine</text>
-  <text x="56" y="210" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">Apache-2.0 · Contracts 0.2.2 · MCP / HTTP · Standalone &amp; EreOn MSA Ready</text>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg-spanproof)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid-spanproof)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glowL-spanproof)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glowR-spanproof)"/>
+  <rect x="1.5" y="1.5" width="1277" height="337" rx="17" fill="none" stroke="url(#acc-spanproof)" stroke-opacity="0.35" stroke-width="2"/>
+
+  <g transform="translate(64, 58)">
+    <rect width="224" height="224" rx="28" fill="#0B1324" stroke="url(#acc-spanproof)" stroke-opacity="0.58" stroke-width="2"/>
+    <circle cx="112" cy="112" r="82" fill="#10B981" fill-opacity="0.06"/>
+    <g transform="translate(52, 52)">
+      <rect x="16" y="22" width="88" height="18" rx="6" fill="none" stroke="#10B981" stroke-width="5"/><rect x="30" y="50" width="66" height="18" rx="6" fill="none" stroke="#34D399" stroke-width="5"/><rect x="16" y="78" width="52" height="18" rx="6" fill="none" stroke="#38BDF8" stroke-width="5"/>
+    </g>
+  </g>
+
+  <g transform="translate(340, 62)">
+    <rect width="382" height="28" rx="6" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.42"/>
+    <text x="14" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#10B981">SYSRUNA STACK · GOVERNANCE &amp; EVALUATION</text>
+  </g>
+
+  <text x="340" y="156" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">spanproof</text>
+  <text x="340" y="204" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#94A3B8">Agent Trace Evaluation, Citation Proof &amp; Pass@k Gate</text>
+
+  <g>
+    <g transform="translate(340, 246)">
+      <rect width="111" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="55.5" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">OTel / OCSF</text>
+    </g>
+    <g transform="translate(461, 246)">
+      <rect width="111" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="55.5" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">Pass@k Gate</text>
+    </g>
+    <g transform="translate(582, 246)">
+      <rect width="135" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="67.5" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">MCP 2026-07-28</text>
+    </g>
+    <g transform="translate(727, 246)">
+      <rect width="88" height="30" rx="15" fill="#0F172A" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.48" stroke-width="1.2"/>
+      <text x="44.0" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0" text-anchor="middle">v0.2.2</text>
+    </g>
+  </g>
+
+  <g opacity="0.28" stroke="url(#acc-spanproof)" stroke-width="1.5" fill="none">
+    <path d="M 1150 0 L 1150 54 L 1204 108 L 1280 108"/>
+    <path d="M 1196 340 L 1196 282 L 1240 238 L 1280 238"/>
+    <circle cx="1204" cy="108" r="4" fill="#10B981"/>
+    <circle cx="1240" cy="238" r="4" fill="#38BDF8"/>
+  </g>
 </svg>

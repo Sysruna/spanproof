@@ -1,0 +1,16 @@
+# spanproof
+
+> OpenTelemetry GenAI span collector, deterministic trajectory auditor, and pass^k CI promotion gate with MCP 2026-07-28.
+
+## Endpoints
+- `GET /health` · `GET /ready`: Liveness and readiness probes
+- `GET /.well-known/sysruna-service.json`: Service manifest (`contracts_version: 0.2.2`, `layer: governance`)
+- `GET /.well-known/oauth-protected-resource`: MCP `2026-07-28` protected resource metadata
+- `POST /mcp`: Stateless JSON-RPC 2.0 MCP server (`initialize`, `server/discover`, `tools/list`, `tools/call`)
+- MCP tools: `spanproof_ingest`, `spanproof_audit_trajectory`, `spanproof_gate_passk`
+
+## Verification & Governance
+- Contracts: `python3 tools/verify_contracts.py` (`0.2.2`)
+- License gate: `python3 tools/verify_license_zones.py` (Apache-2.0 core, Four-Zone firewall)
+- Unit tests: `python3 -m unittest discover -s tests -v`
+- Guide: [`AGENTS.md`](./AGENTS.md) · Repo: `https://github.com/Sysruna/spanproof`

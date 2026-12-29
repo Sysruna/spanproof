@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="spanproof banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="0" y="0" width="960" height="4" fill="url(#ac)"/>
+  <circle cx="840" cy="120" r="88" fill="#8B5CF6" opacity="0.12"/>
+  <circle cx="840" cy="120" r="54" fill="#8B5CF6" opacity="0.18"/>
+  <text x="56" y="82" fill="#8B5CF6" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="600" letter-spacing="2">SYSRUNA / SPANPROOF · :8803</text>
+  <text x="56" y="138" fill="#F8FAFC" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="52" font-weight="700">spanproof</text>
+  <text x="56" y="178" fill="#94A3B8" font-family="Inter,system-ui,-apple-system,sans-serif" font-size="18">Agent trace evaluation, citation proof, and regression grading engine</text>
+  <text x="56" y="210" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">Apache-2.0 · Contracts 0.2.2 · MCP / HTTP · Standalone &amp; EreOn MSA Ready</text>
+</svg>

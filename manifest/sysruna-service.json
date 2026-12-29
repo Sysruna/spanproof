@@ -1,0 +1,30 @@
+{
+  "name": "spanproof",
+  "service_urn": "urn:x-sysruna:service:spanproof:v1",
+  "version": "0.2.2",
+  "contracts_version": "0.2.2",
+  "mcp_protocol_version": "2026-07-28",
+  "status": "public",
+  "layer": "governance",
+  "repository": "https://github.com/Sysruna/spanproof",
+  "license": "Apache-2.0",
+  "summary": "OpenTelemetry GenAI span collector, deterministic trajectory auditor, and pass^k CI promotion gate with MCP 2026-07-28.",
+  "interfaces": [
+    "http",
+    "mcp"
+  ],
+  "healthPath": "/health",
+  "readyPath": "/ready",
+  "llmsPath": "/llms.txt",
+  "mcpEndpoint": "/mcp",
+  "authModes": [
+    "bearer",
+    "none"
+  ],
+  "mcpTools": [
+    "spanproof_ingest",
+    "spanproof_audit_trajectory",
+    "spanproof_gate_passk"
+  ],
+  "homepage": "https://www.sysruna.com/oss/spanproof"
+}

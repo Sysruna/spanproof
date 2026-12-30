@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sysruna/spanproof",
+  "title": "Sysruna spanproof",
+  "description": "OpenTelemetry GenAI span collector, deterministic trajectory auditor, and pass^k CI promotion...",
+  "version": "0.2.2",
+  "websiteUrl": "https://www.sysruna.com/oss/spanproof",
+  "repository": {
+    "url": "https://github.com/Sysruna/spanproof",
+    "source": "github",
+    "id": "1515945038"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:8803/mcp"
+    }
+  ]
+}
